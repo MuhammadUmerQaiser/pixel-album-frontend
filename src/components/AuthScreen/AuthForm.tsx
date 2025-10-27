@@ -180,21 +180,21 @@ const AuthForm: React.FC<AuthFormProps> = ({
             ) : mode === "signup" ? (
               <p>
                 Already have an account?{" "}
-                <Link to="/" className="auth-link">
+                <Link to="/login" className="auth-link">
                   Sign in here
                 </Link>
               </p>
             ) : mode === "forgot-password" ? (
               <p>
                 Remember your password?{" "}
-                <Link to="/" className="auth-link">
+                <Link to="/login" className="auth-link">
                   Back to login
                 </Link>
               </p>
             ) : (
               <p>
                 Back to{" "}
-                <Link to="/" className="auth-link">
+                <Link to="/login" className="auth-link">
                   Login
                 </Link>
               </p>
